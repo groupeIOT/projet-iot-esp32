@@ -5,9 +5,23 @@ Partie pratique du cours IoT sur une carte ESP32-S3.
 | Partie | Contenu | Tag Git |
 |---|---|---|
 | 1 | LAN, serveur HTTP, requêtes manuelles, IA générative + MCP | `http` |
-| 1bis | Capteur ultrason HC-SR04 | (dans `http`) |
+| 1bis | Capteur ultrason HC-SR04 | `capteur` (inclus dans `http`) |
 | 2 | Passage au CoAP, comparaison énergie et transmissions | `coap` |
 | 3 | Passage au MQTT, comparaison des performances | `mqtt` |
+
+Un commit et un tag par étape, dans l'ordre :
+
+| Tag | Commit |
+|---|---|
+| `wifi` | Étape 1 : connexion Wi-Fi de l'ESP32 (LAN) |
+| `http-hello` | Étape 2 : premier serveur HTTP (route `/`) |
+| `http-led` | Étape 3 : route `/led` pour allumer et éteindre la LED |
+| `http-routes` | Étape 4 : routes `/routes` et `/info` |
+| `capteur` | Étape 5 : capteur ultrason HC-SR04 et route `/distance` |
+| `http` | Étape 6 : serveur MCP et pilotage de l'ESP32 par l'IA (fin partie 1) |
+| `coap` | Partie 2 : serveur CoAP sur l'ESP32 et client Python |
+| `mqtt` | Partie 3 : client MQTT sur l'ESP32 et client Python |
+| `comparaison` | Comparaison des performances HTTP / CoAP / MQTT |
 
 ## Structure
 
