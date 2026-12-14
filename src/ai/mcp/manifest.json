@@ -1,0 +1,35 @@
+{
+  "manifest_version": "0.2",
+  "name": "esp32-controller",
+  "display_name": "ESP32 Controller",
+  "version": "1.1.0",
+  "description": "Control an ESP32 using natural language through Claude and MCP.",
+  "author": {
+    "name": "ESP32 Controller",
+    "email": "stambouliiman@gmail.com"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "mcp_server.py",
+    "mcp_config": {
+      "command": "C:\\Users\\stambouli\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+      "args": [
+        "${__dirname}/mcp_server.py"
+      ],
+      "env": {
+        "ESP32_IP": "172.20.10.6"
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "list_capabilities",
+      "description": "Discover the ESP32 capabilities by reading /info and /routes."
+    },
+    {
+      "name": "execute_command",
+      "description": "Call any route of the ESP32 (e.g. /led?state=on, /distance)."
+    }
+  ],
+  "license": "MIT"
+}
